@@ -1,0 +1,110 @@
+.footer {
+  margin-top: auto;
+}
+
+.backToTop {
+  display: block;
+  width: 100%;
+  padding: var(--space-3);
+  background: var(--color-secondary-light);
+  color: var(--color-text-inverse);
+  text-align: center;
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  border: none;
+  cursor: pointer;
+  transition: background var(--transition-fast);
+}
+
+.backToTop:hover {
+  background: #485769;
+}
+
+.main {
+  background: var(--color-secondary);
+  padding: var(--space-10) 0;
+}
+
+.inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 var(--space-4);
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-8);
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.heading {
+  color: var(--color-text-inverse);
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-bold);
+  margin-bottom: var(--space-2);
+}
+
+.link {
+  color: #ddd;
+  font-size: var(--font-size-sm);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+  cursor: pointer;
+}
+
+.link:hover {
+  color: var(--color-text-inverse);
+  text-decoration: underline;
+}
+
+.bottom {
+  background: var(--color-secondary-dark);
+  padding: var(--space-6) 0;
+  border-top: 1px solid #3a4553;
+}
+
+.bottom .inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-6);
+  flex-direction: column;
+}
+
+.bottomLogo {
+  color: var(--color-text-inverse);
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-extrabold);
+  text-decoration: none;
+}
+
+.bottomLogo:hover {
+  color: var(--color-text-inverse);
+  text-decoration: none;
+}
+
+.logoDot {
+  color: var(--color-primary);
+}
+
+.copyright {
+  color: var(--color-text-tertiary);
+  font-size: var(--font-size-sm);
+}
+
+@media (max-width: 768px) {
+  .inner {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-6);
+  }
+}
+
+@media (max-width: 480px) {
+  .inner {
+    grid-template-columns: 1fr;
+    gap: var(--space-4);
+  }
+}
